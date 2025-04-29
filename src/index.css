@@ -1,0 +1,96 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 232 82% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 234 82% 87%;
+    --secondary-foreground: 240 10% 3.9%;
+
+    --muted: 234 82% 97%;
+    --muted-foreground: 240 10% 33.9%;
+
+    --accent: 156 100% 50%;
+    --accent-foreground: 240 10% 3.9%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 234 82% 87%;
+    --input: 234 82% 87%;
+    --ring: 232 82% 56%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 10% 3.9%;
+    --sidebar-primary: 232 82% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 234 82% 97%;
+    --sidebar-accent-foreground: 240 10% 3.9%;
+    --sidebar-border: 234 82% 87%;
+    --sidebar-ring: 232 82% 56%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    
+    --primary: 232 82% 56%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 234 82% 87%;
+    --secondary-foreground: 240 10% 3.9%;
+    
+    --muted: 234 82% 87%;
+    --muted-foreground: 240 10% 33.9%;
+    
+    --accent: 156 100% 50%;
+    --accent-foreground: 240 10% 3.9%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 234 82% 87%;
+    --input: 234 82% 87%;
+    --ring: 232 82% 56%;
+
+    --sidebar-background: 240 10% 3.9%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 232 82% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 234 82% 97%;
+    --sidebar-accent-foreground: 240 10% 3.9%;
+    --sidebar-border: 234 82% 87%;
+    --sidebar-ring: 232 82% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
